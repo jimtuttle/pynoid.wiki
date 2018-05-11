@@ -10,8 +10,10 @@
 
 With no parameters, pynoid creates a short-term identifier.  
 
-### Passing a scheme, template, and NAA:
-``` >>> pynoid.mint(template='zek', scheme="ark:", naa="27712")
+### Passing a scheme, template, and NAA
+
+```
+>>> pynoid.mint(template='zek', scheme="ark:", naa="27712")
 
 'ark:27712/.shrt.k2'
 ```
