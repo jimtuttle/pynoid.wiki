@@ -3,8 +3,7 @@
 ### Creating a default identifier:
 ` >>> pynoid.mint()
 
-'.shrt.09'
-`
+'.shrt.09' `
 
 With no parameters, pynoid creates a short-term identifier.  
 
