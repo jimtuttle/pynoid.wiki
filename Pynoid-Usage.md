@@ -1,10 +1,12 @@
 # Basic Usage
 
-### Creating a default identifier:
+### Creating a default identifier
 
-``` >>> pynoid.mint()
+```
+>>> pynoid.mint()
 
-'.shrt.09'```
+'.shrt.09'
+```
 
 With no parameters, pynoid creates a short-term identifier.  
 
