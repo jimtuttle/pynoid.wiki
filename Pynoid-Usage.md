@@ -17,6 +17,12 @@ With no parameters, pynoid creates a short-term identifier.
 
 'ark:27712/.shrt.k2'
 ```
+### Minting longer identifiers
+```
+>>> pynoid.mint(template='edddek', scheme="ark:", naa="27712")
+'ark:27712/.shrt.c827mp'
+```
+
 # Glossary
 NAA:  Name Assigning Authority.  A unique string assigned to an organization which is then pre-pended to the identifier 
 
